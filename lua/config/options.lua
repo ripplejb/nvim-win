@@ -3,3 +3,5 @@
 -- Add any additional options here
 
 vim.opt.clipboard = "unnamedplus" -- Use system clipboard
+vim.g.autoformat = false
+vim.g.root_spec = { "cwd" }
