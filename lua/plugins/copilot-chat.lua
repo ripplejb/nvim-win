@@ -1,7 +1,11 @@
-require("CopilotChat").setup({
-  sticky = {
-    "@copilot",
+return {
+  {
+    "CopilotC-Nvim/CopilotChat.nvim",
+    opts = {
+      sticky = {
+        "@copilot",
+      },
+    },
   },
-})
-
+}
 
