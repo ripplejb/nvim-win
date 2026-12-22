@@ -3,7 +3,7 @@ return {
     "yetone/avante.nvim",
     event = "VeryLazy",
     version = false,
-    build = "powershell -ExecutionPolicy Bypass -File Build.ps1 -BuildFromSource true",
+    build = "powershell -ExecutionPolicy Bypass -File Build.ps1 -BuildFromSource false",
     opts = {
       -- Set copilot-cli as your active provider
       provider = "copilot-cli",
